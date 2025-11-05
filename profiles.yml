@@ -1,0 +1,23 @@
+test-bigquery-db:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: "service-account-json"
+      project: "ggqqnfx-mcd-mged-kafka"
+      dataset: pdw_raw
+      threads: 4 # Must be a value of 1 or greater
+      OPTIONAL_CONFIG: VALUE
+
+      # These fields come from the service account JSON keyfile
+      keyfile_json:
+        type: service_account
+        project_id: "ggqqnfx-mcd-mged-kafka"
+        private_key_id: "0e73fc1588d1055a24a6434a116014f2f5b61663"
+        private_key: "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDGK7TRHlin0OZV\nxjv0i7jCcBg10Ik1U73803k2/Lo32ERztDjgIKT8UE0bVRPP3IfRjW02HaLgd31Y\nL93Ys/xaNCtRRZsy7QKRq1uoiuvRIn4kCqVoHzXBp2Xz+/i78J/MrQvPpYp56nW3\nCvHXS8kB5GQsbBuw9t1HyJKTg+UO3uWfp9U8+ZR5XmnrXFbU20anMX+G5gKHWC8n\nNekeqUuZuJykz2H0rqrcQXY49iGi5hmY7eOKdpRXAqPnZhhzP+Ap+TkRRw3gVo/R\nQad0KfGkpLs42mpknyCJ1FVzS/5d5t3lxGf+mfffX5LFv++tSHy5AF8xzDtXthpb\nTI/A2bCNAgMBAAECggEAB8MYfwRoRpJ5Iyzzlj2OzBbl692yMiOIkomZ+txlUuCm\ntb1+aND+hV+D1ak8cGzb6QpYF8GLaq1jfHvLfbx3CvV2KOXIEXOVIS2MForyd6uZ\nM0IzfmOSkHZFGQxqjrn7GGJCzyxVwza6y6OjG2K9idRvVAob/4971V721s5Yv39L\n5BgA8BP/TqNQyjipJDygAWw8BqSfv4xHowPjciweBTG9WcRaGn8mWaLmGeFPd430\ni2aJ8+SZxgpqLFBGCDMvVc0u+GCLJ5GNwlsRHOU+P90bbF3VhBIRFaIRcakU/mgS\n/YT21XR9P7X6H4rMEkURmP9aUnFwt/OV7QNtnMnjwQKBgQDvG1lUsYLBDGkPzqsC\nvnzNmHX6YwHBJa96u4auEQD0HwXBUP7Q5mzXUcbv7R+nAVpFWKJ/leewgNzGebUW\nNPE235k57uJvhiiCposMmE7s7BlxSQFXWn3VW9Oca/1TdMAkLH+hOM6C4KcGDtEe\n0pj8qlUOQ1j6cOtMinJn273rXQKBgQDUK/VxR0HVDsDz1ooZdTuk1UQAg908Rzp8\n19YUDc0Fq/zmWLsjXulIpGIEkrPwUp6q7bZDTSkaBjKb1cMf6jcsCM1rlO2wymb2\niavJonoRrL2fWyD9TvvH3me7v40IG2g07W46UJU8IWdJ2HL+OTaLUePt7C4gWfJo\nbuJ4c/e28QKBgCsxlpadJpC3LDeFzxDE1ojRdOaRghyhMS0LuU2ylqiC/igo+I9G\nQP04saZgAKrLrMIAPAKuUtdov/k+vT7Qu459IBH+HHunEaRgb5gL354fHI2BcbOV\nDkw/tV95hp7P5XHjc/7s4ylzadjHTnGx+58RKiJUejtrsKX4EKjAYnOlAoGBALrr\nc1N17IiQc+seIhIllwMzo7I0ec7mDZ/44rBOLEaH68jfeRbDQhBuSbAvsnjRwNlj\njQQj0UcNGL7zhvDx/eM8agUScoki96zRQtfj3Vj+7xuaRCkF0YmW5ZqhOdVfl+Gx\nH0AeyCruXrnPCBfyPZxl68ErJsP3mjjpH3nw6NZxAoGBAKPgeS/YxHaRUMFHtZ+L\n+5hfabqTAt3KFzwfhABSUIzz5/jy0d7DZ7iPoSnvRL12M4gHq6PcftbE+1relSto\njNkkkGmCVTB2l4BYg11YImLlKPN5grR86CGjhvJNTCxyW1WXUY7J06J2nnELhFi1\nfmMskha3WCgNXhM+cBEqTWuW\n-----END PRIVATE KEY-----\n"
+        client_email: "ggqqnfx-mcd-mged-kafka-bigquer@ggqqnfx-mcd-mged-kafka.iam.gserviceaccount.com"
+        client_id: "113800380870316515760"
+        auth_uri: "https://accounts.google.com/o/oauth2/auth"
+        token_uri: "https://oauth2.googleapis.com/token"
+        auth_provider_x509_cert_url: "https://www.googleapis.com/oauth2/v1/certs"
+        client_x509_cert_url: "https://www.googleapis.com/robot/v1/metadata/x509/ggqqnfx-mcd-mged-kafka-bigquer%40ggqqnfx-mcd-mged-kafka.iam.gserviceaccount.com"

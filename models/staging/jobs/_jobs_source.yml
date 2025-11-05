@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: "job_dim"
+    description: "This table contians the infomation about the jobs"
+    database: "ggqqnfx-mcd-mged-kafka"
+    schema: pdw_raw
+    tables:
+      - name: job_dimension

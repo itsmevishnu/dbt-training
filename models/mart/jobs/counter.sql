@@ -1,0 +1,9 @@
+with data_counter as (
+
+    select 
+        job_title_cd as job_code,
+        count(job_title_cd) as numbers
+        from {{ ref('jobs') }}
+        group by job_title_cd
+)
+select * from data_counter

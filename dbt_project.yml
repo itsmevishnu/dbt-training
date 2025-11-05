@@ -1,0 +1,16 @@
+name: test_project
+
+
+version: 1
+
+
+profile: test-bigquery-db
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+
+
+models:
+  users:
+    +materialized: table

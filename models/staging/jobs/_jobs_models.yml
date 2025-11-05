@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: jobs
+    columns:
+      - name: job_title_cd
+        description: "This is the code of the job"
+      - name: job_group
+        description: "This is the category of jobs which belongs to"
